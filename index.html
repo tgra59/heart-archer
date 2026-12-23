@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#15112b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Heart Archer">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="A little Christmas adventure. Tap to start!">
+<meta property="og:title" content="Heart Archer">
+<meta property="og:description" content="A little Christmas adventure. Tap to start!">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script>navigator.serviceWorker?.register("sw.js").catch(() => {})</script>
+<meta property="og:url" content="https://tgra59.github.io/heart-archer/">
+<meta property="og:image" content="https://tgra59.github.io/heart-archer/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Heart Archer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'><path fill='%23ff4f86' d='M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z'/></svg>">
+<style>
+  html, body { margin: 0; height: 100%; background: #15112b; overflow: hidden; overscroll-behavior: none; }
+  body { position: fixed; inset: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  canvas { position: absolute; display: block; image-rendering: pixelated; cursor: none; touch-action: none; }
+  #turn { display: none; }
+  .turned #turn { position: fixed; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: 28px; padding: 24px; background: #15112b; color: #fff4f8; font: 700 22px/1.35 ui-rounded, system-ui, sans-serif; text-align: center; }
+  #turn small { font-size: 16px; font-weight: 500; color: #c9cdf2; }
+  #turn p { display: none; margin: 0; padding: 14px 18px; border-radius: 14px; background: #2a2560; color: #fff4f8; font-size: 16px; font-weight: 500; }
+  .can-install #turn p { display: block; }
+  #turn i { width: 58px; height: 104px; box-sizing: border-box; border: 5px solid #ff7fa9; border-radius: 12px; animation: turn 2.4s ease-in-out infinite; }
+  @keyframes turn { 0%, 25% { transform: none; } 60%, 100% { transform: rotate(-90deg); } }
+  @media (prefers-reduced-motion: reduce) { #turn i { animation: none; transform: rotate(-90deg); } }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Heart Archer: hold to draw the bow, drag to aim, let go to shoot the flying hearts"></canvas>
+<div id="turn"><i></i><div>Turn your phone sideways<br><small>Then tap to continue</small></div><p>For full screen, tap Share, then<br><b>Add to Home Screen</b>, and open it from there</p></div>
+<script src="game.js?v=my08o8aw"></script>
+</body>
+</html>
