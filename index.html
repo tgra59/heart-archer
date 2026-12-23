@@ -25,6 +25,7 @@
   body { position: fixed; inset: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
   canvas { position: absolute; display: block; image-rendering: pixelated; cursor: none; touch-action: none; }
   #turn { display: none; }
+  body:has(#gate) #turn { display: none !important; }
   .turned #turn { position: fixed; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: 28px; padding: 24px; background: #15112b; color: #fff4f8; font: 700 22px/1.35 ui-rounded, system-ui, sans-serif; text-align: center; }
   #turn small { font-size: 16px; font-weight: 500; color: #c9cdf2; }
   #turn p { display: none; margin: 0; padding: 14px 18px; border-radius: 14px; background: #2a2560; color: #fff4f8; font-size: 16px; font-weight: 500; }
@@ -37,6 +38,6 @@
 <body>
 <canvas id="game" aria-label="Heart Archer: hold to draw the bow, drag to aim, let go to shoot the flying hearts"></canvas>
 <div id="turn"><i></i><div>Turn your phone sideways<br><small>Then tap to continue</small></div><p>For full screen, tap Share, then<br><b>Add to Home Screen</b>, and open it from there</p></div>
-<script src="game.js?v=my08o8aw"></script>
+<script src="game.js?v=my096xyf"></script>
 </body>
 </html>
