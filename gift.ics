@@ -1,12 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Heart Archer//EN
+PRODID:-//Regalito//EN
 BEGIN:VEVENT
 UID:present@heart-archer
-DTSTAMP:20261223T152756Z
+DTSTAMP:20261223T160348Z
 DTSTART:20261224T190000Z
 DTEND:20261224T193000Z
-SUMMARY:Your present is ready!
+SUMMARY:Ana, your present is ready!
 DESCRIPTION:Open the heart icon on your phone. https://tgra59.github.io/heart-archer
 BEGIN:VALARM
 ACTION:DISPLAY
