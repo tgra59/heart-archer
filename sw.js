@@ -1,5 +1,5 @@
-const CACHE = 'heart-archer-my096xyf'
-const FILES = ['./', 'game.js?v=my096xyf', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png']
+const CACHE = 'heart-archer-my099g8w'
+const FILES = ['./', 'game.js?v=my099g8w', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png']
 addEventListener('install', (e) => {
   skipWaiting()
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))))
